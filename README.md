@@ -1,4 +1,4 @@
-# Projeto 2: Análise de Sentimento de Resenhas de Filmes (NLP)
+# Projeto: Análise de Sentimento de Resenhas de Filmes (NLP)
 
 Este projeto é uma introdução clássica ao Processamento de Linguagem Natural (PLN) e ao fluxo de trabalho de Machine Learning. O objetivo é construir e treinar um modelo capaz de ler uma resenha de filme (em inglês) e classificá-la como "Positiva" ou "Negativa".
 
@@ -70,4 +70,5 @@ Resenha: 'The actors were brilliant, truly amazing.' -> Sentimento: positive
 Resenha: 'The plot was a little bit boring, but the ending was a nice surprise.' -> Sentimento: negative
 Resenha: 'A masterpiece.' -> Sentimento: positive
 ```
+
 
